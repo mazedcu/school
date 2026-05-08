@@ -1,0 +1,19 @@
+[project]
+name = "school-management"
+version = "0.1.0"
+description = "School Management System"
+dependencies = [
+    "Django==5.2.14",
+    "reportlab>=4.0.0",
+    "python-decouple>=3.8",
+    "psycopg2-binary>=2.9.0",
+    "gunicorn>=21.0.0",
+    "whitenoise>=6.5.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sms_project"]
